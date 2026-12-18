@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varun Pandey</title>
+<meta name="claude:search" content="A personal portfolio website for a backend software engineer, with an introduction, work experience timeline, a featured project, filterable project cards, skills, achievements and contact links. It has a deep navy background with sky blue and pink accents and a drawn illustration of a code window, a server stack and connected services. Also called a developer portfolio, resume site, personal homepage or GitHub Pages site.">
+<meta name="description" content="Varun Pandey: backend software engineer working with Java, Spring Boot, Kafka and Kubernetes. Previously at Samsung SDS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0d2d4d;--line:#1e4468;--ink:#ffffff;--soft:#b9cde0;--sky:#8fd3ff;--pink:#ff5c8a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--sky);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.05}
+h2{font-size:clamp(28px,4vw,40px);font-weight:300;margin-bottom:28px}
+p{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{font-size:13px;color:var(--sky);border:1px solid var(--line);border-radius:99px;padding:2px 10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(10,37,64,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);max-width:none}
+nav b{font-weight:600;font-size:18px}
+nav ul{display:flex;gap:clamp(12px,3vw,28px);list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{color:var(--soft)}nav ul a:hover{color:var(--ink);text-decoration:none}
+@media(max-width:520px){nav ul li:nth-child(3){display:none}}
+</style>
+<nav><div class="wrap">
+  <b>Varun Pandey</b>
+  <ul><li><a href="#work">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:300;letter-spacing:-.02em}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:var(--soft);margin:22px 0 30px;max-width:34em}
+.hero .lead strong{color:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:99px;font-weight:600;font-size:16px}
+.btn.main{background:var(--pink);color:#fff}
+.btn.alt{border:1px solid var(--line);color:var(--ink)}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:28px;font-size:15px;color:var(--soft)}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:520px;margin-inline:auto}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Varun Pandey</h1>
+    <p class="lead">Backend software engineer with <strong>5+ years</strong> of building distributed systems in Java and Spring Boot, from mission-critical communication servers at <strong>Samsung SDS</strong> to Kafka-driven workforce and inventory platforms.</p>
+    <div class="cta">
+      <a class="btn main" href="#work">See my experience</a>
+      <a class="btn alt" href="https://github.com/monk78">GitHub ↗</a>
+    </div>
+    <div class="meta"><span>New Delhi, India</span><span>B.Tech CSE, NIT Srinagar</span><span>Java · Spring Boot · Kafka · Kubernetes</span></div>
+  </div>
+
+  <svg viewBox="0 0 560 440" role="img" aria-label="Illustration of a code window with a Spring controller, a stack of servers and connected services">
+    <defs>
+      <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123a63"/><stop offset="1" stop-color="#0a2540"/></linearGradient>
+      <linearGradient id="win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16406a"/><stop offset="1" stop-color="#0f3256"/></linearGradient>
+      <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7aa0"/><stop offset="1" stop-color="#e94676"/></linearGradient>
+    </defs>
+    <circle cx="300" cy="215" r="200" fill="url(#glow)"/>
+    <circle cx="300" cy="215" r="150" fill="none" stroke="#1e4468" stroke-dasharray="3 7"/>
+    <!-- shadow -->
+    <ellipse cx="280" cy="410" rx="210" ry="14" fill="#061a2e"/>
+    <!-- code window -->
+    <rect x="60" y="78" width="330" height="250" rx="16" fill="#061a2e" transform="translate(10 12)"/>
+    <rect x="60" y="78" width="330" height="250" rx="16" fill="url(#win)" stroke="#2a5a86"/>
+    <path d="M60 110h330" stroke="#2a5a86"/>
+    <circle cx="82" cy="94" r="5" fill="#ff5c8a"/><circle cx="100" cy="94" r="5" fill="#8fd3ff"/><circle cx="118" cy="94" r="5" fill="#b9cde0"/>
+    <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#b9cde0">
+      <text x="82" y="140" fill="#ff5c8a">@RestController</text>
+      <text x="82" y="164"><tspan fill="#8fd3ff">class</tspan> JobController {</text>
+      <text x="98" y="188"><tspan fill="#ff5c8a">@PostMapping</tspan>("/jobs")</text>
+      <text x="98" y="212">Job assign(Job j) {</text>
+      <text x="114" y="236">kafka.send(<tspan fill="#8fd3ff">"jobs"</tspan>, j);</text>
+      <text x="82" y="260">}</text>
+    </g>
+    <!-- mini chart inside window -->
+    <polyline points="84,308 120,296 150,302 186,286 220,292 254,276 290,282 330,262 366,266" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="366" cy="266" r="5" fill="#ff5c8a"/>
+    <!-- neural net -->
+    <g stroke="#3f6f99" stroke-width="1.5">
+      <path d="M402 52L458 30M402 52L458 74M402 96L458 30M402 96L458 74M458 30L512 52M458 74L512 52"/>
+    </g>
+    <circle cx="402" cy="52" r="9" fill="#8fd3ff"/><circle cx="402" cy="96" r="9" fill="#8fd3ff"/>
+    <circle cx="458" cy="30" r="9" fill="#ffffff"/><circle cx="458" cy="74" r="9" fill="#ffffff"/>
+    <circle cx="512" cy="52" r="11" fill="#ff5c8a"/>
+    <!-- server stack -->
+    <g>
+      <rect x="386" y="178" width="136" height="232" rx="16" fill="#061a2e" transform="translate(8 8)"/>
+      <rect x="386" y="178" width="136" height="232" rx="16" fill="url(#ph)"/>
+      <rect x="398" y="192" width="112" height="60" rx="10" fill="#0a2540"/>
+      <rect x="398" y="264" width="112" height="60" rx="10" fill="#0a2540"/>
+      <rect x="398" y="336" width="112" height="60" rx="10" fill="#0a2540"/>
+      <g fill="#1e4468"><rect x="412" y="216" width="56" height="6" rx="3"/><rect x="412" y="288" width="56" height="6" rx="3"/><rect x="412" y="360" width="56" height="6" rx="3"/>
+      <rect x="412" y="230" width="38" height="6" rx="3"/><rect x="412" y="302" width="38" height="6" rx="3"/><rect x="412" y="374" width="38" height="6" rx="3"/></g>
+      <circle cx="492" cy="222" r="5" fill="#8fd3ff"/><circle cx="492" cy="294" r="5" fill="#8fd3ff"/><circle cx="492" cy="366" r="5" fill="#ff5c8a"/>
+      <g font-family="Hanken Grotesk,system-ui,sans-serif" font-size="11" fill="#b9cde0"><text x="412" y="208">api</text><text x="412" y="280">kafka</text><text x="412" y="352">postgres</text></g>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+.figs{border-block:1px solid var(--line);background:var(--bg2)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.figs b{display:block;font-size:clamp(32px,4.5vw,48px);font-weight:300;line-height:1.1;color:var(--ink)}
+.figs b em{font-style:normal;color:var(--pink)}
+.figs span{font-size:15px;color:var(--soft)}
+@media(max-width:700px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band figs" aria-label="At a glance" style="padding-block:clamp(28px,4vw,48px)"><div class="wrap">
+  <div><b>5<em>+</em></b><span>years as a software engineer</span></div>
+  <div><b>#120</b><span>global rank, HackerEarth Long Challenge</span></div>
+  <div><b>#128</b><span>global rank, CodeChef Long Challenge</span></div>
+  <div><b>Pro</b><span>Samsung Pro Level Certification</span></div>
+</div></section>
+
+<style>
+.jobs{display:grid;gap:22px}
+.job{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:clamp(16px,4vw,48px);padding:clamp(22px,3.5vw,36px);background:var(--bg2);border:1px solid var(--line);border-radius:20px}
+.job h3{font-size:clamp(22px,2.6vw,28px);font-weight:500;margin-bottom:6px}
+.job .role{color:var(--pink);font-weight:600}
+.job .when{color:var(--soft);font-size:15px;margin-top:6px}
+.job ul.pts{margin:0;padding-left:1.1em;display:grid;gap:8px;color:var(--soft)}
+.job ul.pts li::marker{color:var(--sky)}
+.job .tags{margin-top:18px}
+@media(max-width:760px){.job{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <article class="job">
+      <div><h3>Pioneer InfoTech</h3><div class="role">Software Engineer</div><div class="when">Mar 2023 – Dec 2026 · Remote</div></div>
+      <div>
+        <ul class="pts">
+          <li>Built a railway workshop management system in Java, Spring Boot and PostgreSQL that digitised maintenance workflows, job allocation, inspection tracking and progress reporting.</li>
+          <li>Implemented inventory management with Spring Boot, Hibernate and JPA, covering stock tracking, material issuance and inventory transactions.</li>
+          <li>Worked on a workforce management system for attendance, absentee records and automated incentive sheets, with Apache Kafka for asynchronous communication between services.</li>
+          <li>Integrated Google Cloud Pub/Sub and gRPC for messaging and inter-service calls, and deployed services with Docker and Kubernetes.</li>
+        </ul>
+        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Kafka</li><li>GCP Pub/Sub</li><li>gRPC</li><li>Kubernetes</li></ul>
+      </div>
+    </article>
+    <article class="job">
+      <div><h3>Samsung SDS</h3><div class="role">Software Engineer</div><div class="when">Jul 2021 – Feb 2023 · Gurugram</div></div>
+      <div>
+        <ul class="pts">
+          <li>Developed backend features for the Group Management Server, part of a distributed, multi-server platform for mission-critical push-to-talk and video (MCPTT/MCVideo) over LTE, built on 3GPP standards for emergency and disaster communication.</li>
+          <li>Extended group management through XCAP operations and XML configuration handling, and worked on group call key distribution for secure communication.</li>
+          <li>Cleared the Samsung Pro Level Certification and mentored other engineers preparing for it.</li>
+        </ul>
+        <ul class="tags"><li>Java</li><li>Spring</li><li>Microservices</li><li>XCAP</li><li>3GPP MCX</li></ul>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,44px);margin-bottom:28px}
+.feat .kick{font-size:15px;color:var(--pink);font-weight:600;margin-bottom:10px}
+.feat h3{font-size:clamp(28px,3.6vw,40px);font-weight:400;margin-bottom:16px}
+.feat p{color:var(--soft);margin-bottom:20px;max-width:38em}
+.feat .go{display:inline-block;margin-top:22px;font-weight:600}
+.flow{display:grid;gap:10px}
+.flow div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.flow i{font-style:normal;color:var(--soft)}
+.flow .bar{display:flex;flex-wrap:wrap;gap:6px}
+.flow .bar span{background:#123a63;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px}
+.flow .bar span.out{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
+@media(max-width:460px){.flow div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="projects" style="padding-bottom:clamp(20px,3vw,40px)"><div class="wrap">
+  <h2>Projects</h2>
+  <p style="color:var(--soft);margin:-12px 0 28px;max-width:40em">Things I built outside work, from a hackathon forecasting system to React, Android and deep learning projects.</p>
+  <article class="feat">
+    <div>
+      <div class="kick">Featured · Lowe's India Hackathon</div>
+      <h3>Stock Replenishment System</h3>
+      <p>Answers the two questions a store has to ask before reordering. Computer vision counts the stock on the shelf from a photo, and an LSTM network forecasts each product's sales for the next month, learned from 2.9 million sales records.</p>
+      <ul class="tags"><li>Python</li><li>OpenCV</li><li>Keras LSTM</li><li>Pandas</li></ul>
+      <a class="go" href="https://github.com/monk78/Stock-Replenishment-System">View on GitHub ↗</a>
+    </div>
+    <div class="flow" aria-label="How the system works">
+      <div><i>Stock on hand</i><div class="bar"><span>Photo</span><span>Threshold</span><span>Connected components</span><span class="out">Item count</span></div></div>
+      <div><i>Demand</i><div class="bar"><span>Daily sales</span><span>Monthly totals</span><span>12-month windows</span><span class="out">LSTM forecast</span></div></div>
+      <div><i>Decision</i><div class="bar"><span>Count + forecast</span><span class="out">How much to reorder</span></div></div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--soft);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#0a2540;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:12px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--sky);transform:translateY(-2px)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.card h3{font-size:20px;font-weight:600;line-height:1.25}
+.card small{font-size:13px;color:var(--soft);white-space:nowrap}
+.card p{color:var(--soft);font-size:16px;flex:1}
+.card a{font-weight:600;font-size:15px}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button id="f-all" data-f="all" aria-pressed="true">All</button>
+    <button id="f-ml" data-f="ml" aria-pressed="false">Machine learning</button>
+    <button id="f-web" data-f="web" aria-pressed="false">Web</button>
+    <button id="f-android" data-f="android" aria-pressed="false">Android</button>
+    <button id="f-java" data-f="java" aria-pressed="false">Java &amp; SQL</button>
+  </div>
+  <div class="grid" id="list"></div>
+</div></section>
+
+<style>
+.skills .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:28px}
+.skills h3{font-size:16px;font-weight:600;color:var(--pink);margin-bottom:12px}
+.skills ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--soft)}
+</style>
+<section class="band skills" id="skills" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap" style="display:block">
+  <h2>Skills</h2>
+  <div class="wrap" style="max-width:none" id="sk"></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.about p{color:var(--soft);margin-bottom:16px;max-width:36em}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--sky)}
+.tl li:first-child::before{background:var(--pink)}
+.tl b{display:block;font-weight:600;font-size:18px}
+.tl span{color:var(--soft);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <div>
+    <h2>Education</h2>
+    <ol class="tl">
+      <li><b>NIT Srinagar</b><span>B.Tech in Computer Science and Engineering · 2017 – 2021</span></li>
+    </ol>
+    <p>At NIT Srinagar I built web, Android and machine-learning projects alongside coursework, and practised competitive programming on CodeChef, HackerEarth, SPOJ, Codeforces and UVa.</p>
+  </div>
+  <div>
+    <h2>Achievements</h2>
+    <ol class="tl">
+      <li><b>Global rank 120</b><span>HackerEarth Long Challenge</span></li>
+      <li><b>Global rank 128</b><span>CodeChef Long Challenge</span></li>
+      <li><b>Samsung Pro Level Certification</b><span>Samsung's advanced programming and problem-solving test</span></li>
+      <li><b>Infosys InfyTQ Certification</b><span>Infosys</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--pink);color:#fff}
+.contact .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.contact h2{margin:0;font-weight:300;font-size:clamp(30px,4.5vw,48px)}
+.contact .btn{background:#0a2540;color:#fff}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's talk.</h2>
+    <p style="margin-top:10px;font-size:18px">Email me at <a href="mailto:varun78cse@gmail.com" style="color:#fff;text-decoration:underline">varun78cse@gmail.com</a></p>
+  </div>
+  <div class="cta"><a class="btn" href="https://linkedin.com/in/varunpandey78">LinkedIn ↗</a><a class="btn" href="https://github.com/monk78">GitHub ↗</a></div>
+</div></section>
+<footer>© <span id="yr">2026</span> Varun Pandey · Hosted on GitHub Pages</footer>
+
+<script>
+{
+  const projects = [
+    {n:"Streaming Video", y:"2019", c:"web", d:"A Twitch-style live streaming app. Sign in with Google, create a stream and broadcast to it from OBS. A Node media server relays it and viewers watch it live in the browser.", t:["React","Redux","Node.js","RTMP"], r:"streaming-video"},
+    {n:"Image Browsing", y:"2019", c:"web", d:"Searches Unsplash photos and arranges the results in a masonry grid built with CSS Grid. Each image measures itself after loading so the columns fit together without gaps.", t:["React","Axios","Unsplash API"], r:"Image-Browsing"},
+    {n:"Blog Front Page", y:"2019", c:"web", d:"A blog home page that loads posts and their authors from a REST API, using Redux Thunk so each author is fetched only once.", t:["React","Redux Thunk","Lodash"], r:"blog-front-page"},
+    {n:"EarthQuake", y:"2020", c:"android", d:"An Android app that lists earthquakes with their magnitude, location and time, parsed from USGS GeoJSON data.", t:["Java","Android","JSON"], r:"EarthQuake"},
+    {n:"Deep Learning Models", y:"2019", c:"ml", d:"Keras notebooks covering CNNs on MNIST and CIFAR-10, transfer learning with VGG16, autoencoders, and LSTM text generation trained on Plato.", t:["Keras","TensorFlow","CNN","LSTM"], r:"Deep-Learning-Model"},
+    {n:"Kaggle: MNIST Digit Recognizer", y:"2019", c:"ml", d:"Controlled experiments to choose a CNN architecture: how many layers, feature maps, dense units and how much dropout.", t:["Keras","CNN","Kaggle"], r:"Kaggle_Code"},
+    {n:"Machine Learning Practice", y:"2019", c:"ml", d:"Classic algorithms written from scratch: linear and logistic regression, KNN, k-means, an ID3 decision tree and a two-layer neural network.", t:["NumPy","scikit-learn","Pandas"], r:"Practice-Models-Machine-Learning"},
+    {n:"Online Exam Portal", y:"2019", c:"java", d:"A web application where candidates take multiple-choice tests and are graded straight away, and companies filter candidates by grade or technology.", t:["JSP","Java","MySQL"], r:"Online-Exam-Portal"},
+    {n:"SQL Banking", y:"2019", c:"java", d:"A console program that transfers money between accounts at two banks, checking balances and IFSC codes, using JDBC with MySQL.", t:["Java","JDBC","MySQL"], r:"SQL_BANKING_"}
+  ];
+  const skills = [
+    ["Languages", ["Java","C++","Python","JavaScript","SQL"]],
+    ["Backend", ["Spring Boot & Spring","Spring Security","Hibernate & JPA","REST APIs","Microservices"]],
+    ["Data & messaging", ["PostgreSQL","MySQL","Redis","Apache Kafka","GCP Pub/Sub & gRPC"]],
+    ["Cloud & DevOps", ["Google Cloud Platform","Docker & Kubernetes","Terraform","Jenkins & GitHub Actions","CI/CD"]],
+    ["Design & CS", ["System design (HLD, LLD)","Design patterns","Data structures & algorithms","Operating systems","Computer networks"]]
+  ]
+  const esc = s => String(s).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  const list = document.getElementById("list");
+  const draw = f => {
+    list.innerHTML = projects.filter(p => f === "all" || p.c === f).map(p => `
+      <article class="card">
+        <div class="top"><h3>${esc(p.n)}</h3><small>${esc(p.y)}</small></div>
+        <p>${esc(p.d)}</p>
+        <ul class="tags">${p.t.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        <a href="https://github.com/monk78/${esc(p.r)}">View code ↗</a>
+      </article>`).join("");
+  };
+  draw("all");
+  for (const b of document.querySelectorAll(".filters button")) {
+    b.addEventListener("click", () => {
+      for (const o of document.querySelectorAll(".filters button")) o.setAttribute("aria-pressed", String(o === b));
+      draw(b.dataset.f);
+    });
+  }
+  document.getElementById("sk").innerHTML = skills.map(([h, xs]) => `<div><h3>${esc(h)}</h3><ul>${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  addEventListener("claude:export", e => e.detail.setRows("#list", projects.map(p => ({Project:p.n, Year:p.y, Description:p.d, Built_with:p.t.join(", "), Link:"https://github.com/monk78/"+p.r}))));
+}
+</script>
+</body>
+</html>
