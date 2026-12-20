@@ -140,22 +140,22 @@ window.CATALOG = [
   { key: "dist", title: "Distributed systems fundamentals",
     blurb: "The theory behind every \"what happens if this node dies?\" question.",
     core: [
-      "Scaling up vs scaling out",
-      "*Load balancing: L4 vs L7 and algorithms",
-      "*Stateless services and where session state goes",
-      "*CAP and PACELC in plain terms",
-      "Consistency models",
-      "*Timeouts, retries, backoff and jitter"
+      "@dist-scale|Scaling up vs scaling out",
+      "*@dist-lb|Load balancing: L4 vs L7 and algorithms",
+      "*@dist-stateless|Stateless services and where session state goes",
+      "*@dist-cap|CAP and PACELC in plain terms",
+      "@dist-consistency|Consistency models",
+      "*@dist-retries|Timeouts, retries, backoff and jitter"
     ],
     depth: [
       "*@dist-hashring|Consistent hashing and virtual nodes",
-      "*Leader election with Raft",
-      "*Quorums: N, R and W",
-      "Clocks: Lamport and vector clocks",
-      "*Two-phase commit vs sagas",
-      "Split brain, fencing and failure detection",
-      "*Unique ID generation: UUIDv7 and Snowflake",
-      "Bloom filters, HyperLogLog and count-min sketch"
+      "*@dist-raft|Leader election with Raft",
+      "*@dist-quorum|Quorums: N, R and W",
+      "@dist-clocks|Clocks: Lamport and vector clocks",
+      "*@dist-2pc|Two-phase commit vs sagas",
+      "@dist-splitbrain|Split brain, fencing and failure detection",
+      "*@dist-ids|Unique ID generation: UUIDv7 and Snowflake",
+      "@dist-sketches|Bloom filters, HyperLogLog and count-min sketch"
     ] },
   { key: "micro", title: "Microservices patterns",
     blurb: "How services find each other, talk to each other and survive each other's failures.",
