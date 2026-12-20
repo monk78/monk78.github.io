@@ -268,35 +268,35 @@ window.CATALOG = [
   { key: "obs", title: "Observability and reliability",
     blurb: "Knowing when production is broken, why, and how to stop it happening again.",
     core: [
-      "Logs, metrics and traces",
-      "Structured logging with correlation IDs",
-      "*Metrics with Micrometer, Prometheus and Grafana",
+      "@obs-pillars|Logs, metrics and traces",
+      "@obs-logging|Structured logging with correlation IDs",
+      "*@obs-metrics|Metrics with Micrometer, Prometheus and Grafana",
       "*@obs-tracing|How a distributed trace is built",
-      "The four golden signals"
+      "@obs-golden|The four golden signals"
     ],
     depth: [
-      "*SLIs, SLOs and error budgets",
-      "Alerting on symptoms, not causes",
-      "*Incident response",
-      "Blameless postmortems",
-      "Chaos engineering and game days",
-      "Capacity planning"
+      "*@obs-slo|SLIs, SLOs and error budgets",
+      "@obs-alerting|Alerting on symptoms, not causes",
+      "*@obs-incident|Incident response",
+      "@obs-postmortem|Blameless postmortems",
+      "@obs-chaos|Chaos engineering and game days",
+      "@obs-capacity|Capacity planning"
     ] },
   { key: "perf", title: "Performance and scalability",
     blurb: "Finding the real bottleneck before adding servers.",
     core: [
-      "*Latency, throughput and percentiles",
-      "Load testing with Gatling, k6 or JMeter",
-      "*Profiling a Spring Boot app",
-      "Hunting slow queries"
+      "*@perf-latency|Latency, throughput and percentiles",
+      "@perf-loadtest|Load testing with Gatling, k6 or JMeter",
+      "*@perf-profiling|Profiling a Spring Boot app",
+      "@perf-slowqueries|Hunting slow queries"
     ],
     depth: [
-      "*Little's law and queueing",
-      "*Tail latency and timeout budgets",
+      "*@perf-littles|Little's law and queueing",
+      "*@perf-tail|Tail latency and timeout budgets",
       "*@perf-pools|Thread pools and connection pools as one system",
-      "*Scaling a service from 1k to 100k requests per second",
-      "Async processing and batching",
-      "JVM tuning for containers"
+      "*@perf-scaling|Scaling a service from 1k to 100k requests per second",
+      "@perf-async|Async processing and batching",
+      "@perf-jvm|JVM tuning for containers"
     ] },
   { key: "test", title: "Testing",
     blurb: "Tests that give you confidence to deploy on a Friday.",
