@@ -67,7 +67,7 @@
     const doneN = ALL.filter(l => done.has(l.id)).length;
     view.innerHTML = `
       <section class="band hero"><div class="wrap">
-        <h1>Engineering, animated.</h1>
+        <h1>Interactive Engineering</h1>
         <p>Watch a request travel through Spring Boot, a pod get scheduled on Kubernetes, a sliding window move across an array. Every lesson plays step by step, with the code beside it, from SDE2 fundamentals to SDE3 depth.</p>
         <div class="stats">
           <div><b>${TRACKS.filter(t => !t.soon).length}</b><span>tracks</span></div>
