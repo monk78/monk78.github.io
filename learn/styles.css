@@ -123,3 +123,11 @@ code{font-family:var(--mono);color:var(--sky);font-size:.92em;overflow-wrap:anyw
 .results h1{font-size:28px;font-weight:400;margin-bottom:18px}
 .empty{color:var(--soft)}
 footer{padding:22px max(4vw,16px) 40px;color:var(--soft);font-size:14px;border-top:1px solid var(--line);text-align:center}
+
+/* tracks */
+.sec-h{font-size:clamp(22px,2.6vw,28px);font-weight:400;margin:6px 0 18px}
+.results .sec-h{margin-top:28px}
+.tracks{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.mod.track h3{font-size:24px}
+.mod.soon{border-style:dashed;opacity:.85}
+.mod .n .tag{margin-left:8px;font-weight:500}
