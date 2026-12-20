@@ -340,14 +340,14 @@ window.CATALOG = [
     blurb: "Scope, influence and judgement: what moves an engineer from SDE2 to SDE3.",
     core: [
       "*@lead-designdoc|From idea to shipped: the design document process",
-      "Running a design review",
-      "Architecture decision records",
-      "Milestones and estimation",
-      "Making the case for technical debt",
-      "Mentoring and code review",
-      "Owning incidents and postmortems",
-      "Working with product and other teams",
-      "Behavioural interviews with STAR stories"
+      "@lead-review|Running a design review",
+      "@lead-adr|Architecture decision records",
+      "@lead-estimation|Milestones and estimation",
+      "@lead-techdebt|Making the case for technical debt",
+      "@lead-mentoring|Mentoring and code review",
+      "@lead-incidents|Owning incidents and postmortems",
+      "@lead-stakeholders|Working with product and other teams",
+      "@lead-star|Behavioural interviews with STAR stories"
     ],
     depth: [] }
 ];
