@@ -226,22 +226,22 @@ window.CATALOG = [
   { key: "sec", title: "Security",
     blurb: "From the login form to the service-to-service call.",
     core: [
-      "Authentication vs authorization",
-      "*The Spring Security filter chain",
+      "@sec-authn|Authentication vs authorization",
+      "*@sec-filters|The Spring Security filter chain",
       "*@sec-jwt|Login and JWT authentication, step by step",
-      "*Access tokens and refresh tokens",
-      "Password storage: bcrypt and argon2",
-      "Role- and permission-based access",
-      "OWASP API Top 10",
-      "Secrets management"
+      "*@sec-refresh|Access tokens and refresh tokens",
+      "@sec-passwords|Password storage: bcrypt and argon2",
+      "@sec-rbac|Role- and permission-based access",
+      "@sec-owasp|OWASP API Top 10",
+      "@sec-secrets|Secrets management"
     ],
     depth: [
-      "*OAuth 2.0 and OpenID Connect with PKCE",
-      "*TLS and mutual TLS",
-      "Multi-tenant data isolation",
-      "Zero-trust networking basics",
-      "Audit logging and compliance",
-      "Threat modelling a feature"
+      "*@sec-oauth|OAuth 2.0 and OpenID Connect with PKCE",
+      "*@sec-tls|TLS and mutual TLS",
+      "@sec-tenant|Multi-tenant data isolation",
+      "@sec-zerotrust|Zero-trust networking basics",
+      "@sec-audit|Audit logging and compliance",
+      "@sec-threat|Threat modelling a feature"
     ] },
   { key: "ops", title: "Containers, cloud, CI/CD and deployment",
     blurb: "From a merged pull request to users, and how it runs once there.",
