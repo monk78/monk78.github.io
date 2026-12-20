@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Varun Pandey</title>
-<meta name="claude:search" content="A personal portfolio website for a backend software engineer, with an introduction, work experience timeline, a resume section with view and download buttons, two animated horizontal request flows, a write path and a cache read path, through a client, API gateway, microservice, Redis, Kafka and a database, a featured project, filterable project cards, skills, achievements and contact links. It has a deep navy background with sky blue and pink accents and a drawn illustration of a code window, a server stack and connected services. Also called a developer portfolio, resume site, personal homepage or GitHub Pages site.">
+<meta name="claude:search" content="A personal portfolio website for a backend software engineer, with an introduction, work experience timeline, a resume section with view and download buttons, two animated horizontal request flows, a write path and a cache read path, through a client, API gateway, microservice, Redis, Kafka and a database, a link to an animated backend course the engineer is building, a featured project, filterable project cards, skills, achievements and contact links. It has a deep navy background with sky blue and pink accents and a drawn illustration of a code window, a server stack and connected services. Also called a developer portfolio, resume site, personal homepage or GitHub Pages site.">
 <meta name="description" content="Varun Pandey: backend software engineer working with Java, Spring Boot, Kafka and Kubernetes. Previously at Samsung SDS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,11 +34,11 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav b{font-weight:600;font-size:18px}
 nav ul{display:flex;gap:clamp(12px,3vw,28px);list-style:none;margin:0;padding:0;font-size:15px}
 nav ul a{color:var(--soft)}nav ul a:hover{color:var(--ink);text-decoration:none}
-@media(max-width:600px){nav ul li:nth-child(2),nav ul li:nth-child(3){display:none}}
+@media(max-width:600px){nav ul li:nth-child(1),nav ul li:nth-child(2),nav ul li:nth-child(4){display:none}}
 </style>
 <nav><div class="wrap">
   <b>Varun Pandey</b>
-  <ul><li><a href="#work">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#work">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#learn">Learn</a></li><li><a href="#skills">Skills</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 </div></nav>
 
 <style>
@@ -272,6 +272,42 @@ nav ul a{color:var(--soft)}nav ul a:hover{color:var(--ink);text-decoration:none}
     <button id="f-java" data-f="java" aria-pressed="false">Java &amp; SQL</button>
   </div>
   <div class="grid" id="list"></div>
+</div></section>
+
+<style>
+.learn{background:var(--bg2);border-block:1px solid var(--line)}
+.learn .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.learn .kick{color:var(--pink);font-weight:600;font-size:15px;margin-bottom:10px}
+.learn h2{margin-bottom:16px}
+.learn p{color:var(--soft);max-width:36em;margin-bottom:22px}
+.learn .nums{display:flex;flex-wrap:wrap;gap:10px 32px;margin-bottom:26px}
+.learn .nums b{display:block;font-size:clamp(28px,3.4vw,38px);font-weight:300;line-height:1.1}
+.learn .nums span{font-size:14px;color:var(--soft)}
+.peek{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.peek .ttl{font-size:14px;color:var(--soft);margin-bottom:14px}
+.peek .run{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.peek .run span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:14px}
+.peek .run span.on{border-color:var(--pink);background:#3a2448}
+.peek .run i{color:var(--soft);font-style:normal}
+.peek .chip{display:inline-block;margin-top:18px;background:var(--pink);color:#0a2540;border-radius:99px;padding:3px 12px;font:600 13px ui-monospace,Menlo,Consolas,monospace}
+@media(max-width:820px){.learn .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band learn" id="learn"><div class="wrap">
+  <div>
+    <div class="kick">Side project · Backend in Motion</div>
+    <h2>Learn backend engineering, animated</h2>
+    <p>An animated course I'm building for engineers preparing for SDE2 and SDE3 roles. Each lesson plays a request or data structure step by step on a diagram, with the code beside it: from Java and Spring Boot internals to Kafka, system design and deployment.</p>
+    <div class="nums"><div><b>17</b><span>modules</span></div><div><b>247</b><span>lessons planned</span></div><div><b>20</b><span>animated so far</span></div></div>
+    <div class="cta">
+      <a class="btn main" href="learn/">Open the course</a>
+      <a class="btn alt" href="learn/#rest-flow">Try the REST request lesson</a>
+    </div>
+  </div>
+  <a class="peek" href="learn/#rest-flow" style="color:inherit;text-decoration:none" aria-label="Open the lesson: How a REST API request travels through Spring Boot">
+    <div class="ttl">Lesson preview · Spring Boot internals</div>
+    <div class="run"><span>Client</span><i>→</i><span>Tomcat</span><i>→</i><span>Filters</span><i>→</i><span>DispatcherServlet</span><i>→</i><span class="on">UserController</span><i>→</i><span>UserService</span><i>→</i><span>Repository</span><i>→</i><span>PostgreSQL</span></div>
+    <span class="chip">GET /api/users/42</span>
+  </a>
 </div></section>
 
 <style>
