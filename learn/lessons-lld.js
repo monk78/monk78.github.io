@@ -3,7 +3,7 @@
 lesson({
   id: "lld-solid", title: "SOLID principles with before-and-after code",
   intro: "One InvoiceService that does everything, refactored principle by principle. Each step shows the smell, the fix, and what it buys you.",
-  w: 1240, h: 460,
+  w: 1240, h: 500,
   nodes: {
     god: {x: 150, y: 230, w: 230, t: "InvoiceService", s: "does everything"},
     s: {x: 560, y: 70, w: 220, t: "S: single resp.", s: "one reason to change"},
@@ -355,9 +355,9 @@ lesson({
     issue: {x: 160, y: 330, w: 200, t: "PartIssue", s: "qty, issuedAt"},
     part: {x: 450, y: 330, w: 200, t: "Part", s: "sku, name"},
     store: {x: 450, y: 120, w: 200, t: "«interface» Stock", s: "reserve()"},
-    tech: {x: 740, y: 110, w: 160, t: ":Technician", s: "actor"},
-    svc: {x: 920, y: 110, w: 160, t: ":IssueService", s: ""},
-    stk: {x: 1100, y: 110, w: 170, t: ":StockService", s: ""}
+    tech: {x: 740, y: 160, w: 160, t: ":Technician", s: "actor"},
+    svc: {x: 920, y: 160, w: 160, t: ":IssueService", s: ""},
+    stk: {x: 1100, y: 160, w: 170, t: ":StockService", s: ""}
   },
   edges: [["job","issue"],["issue","part"],["job","store"],["tech","svc"],["svc","stk"]],
   code: {
