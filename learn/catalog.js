@@ -119,23 +119,23 @@ window.CATALOG = [
   { key: "msg", title: "Messaging and event-driven systems",
     blurb: "Kafka, Pub/Sub and the patterns that make asynchronous systems reliable.",
     core: [
-      "Why queues: decoupling, buffering, async work",
-      "Queue vs pub/sub; Kafka vs RabbitMQ vs SQS vs Pub/Sub",
+      "@msg-why|Why queues: decoupling, buffering, async work",
+      "@msg-compare|Queue vs pub/sub; Kafka vs RabbitMQ vs SQS vs Pub/Sub",
       "*@msg-kafka|How Kafka moves a message from producer to consumer",
-      "*Producers: partition keys, batching, acks",
-      "*Consumer groups and rebalancing",
-      "Spring Kafka: listeners, error handlers, retry topics",
-      "*Dead letter queues and poison messages"
+      "*@msg-producer|Producers: partition keys, batching, acks",
+      "*@msg-groups|Consumer groups and rebalancing",
+      "@msg-spring|Spring Kafka: listeners, error handlers, retry topics",
+      "*@msg-dlq|Dead letter queues and poison messages"
     ],
     depth: [
-      "*Delivery guarantees: at-most-once, at-least-once, exactly-once",
-      "*Message ordering and what breaks it",
+      "*@msg-delivery|Delivery guarantees: at-most-once, at-least-once, exactly-once",
+      "*@msg-ordering|Message ordering and what breaks it",
       "*@msg-outbox|The transactional outbox pattern",
-      "Idempotent consumers and deduplication",
-      "*Consumer lag, backpressure and scaling consumers",
-      "Event sourcing and CQRS",
-      "Schema evolution with Avro or Protobuf",
-      "Kafka Streams basics"
+      "@msg-idempotent|Idempotent consumers and deduplication",
+      "*@msg-lag|Consumer lag, backpressure and scaling consumers",
+      "@msg-es|Event sourcing and CQRS",
+      "@msg-schema|Schema evolution with Avro or Protobuf",
+      "@msg-streams|Kafka Streams basics"
     ] },
   { key: "dist", title: "Distributed systems fundamentals",
     blurb: "The theory behind every \"what happens if this node dies?\" question.",
