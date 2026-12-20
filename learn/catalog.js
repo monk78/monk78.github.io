@@ -301,18 +301,18 @@ window.CATALOG = [
   { key: "test", title: "Testing",
     blurb: "Tests that give you confidence to deploy on a Friday.",
     core: [
-      "*The test pyramid",
-      "JUnit 5 and Mockito",
-      "Spring test slices",
+      "*@test-pyramid|The test pyramid",
+      "@test-junit|JUnit 5 and Mockito",
+      "@test-slices|Spring test slices",
       "*@test-containers|Integration tests with Testcontainers",
-      "Testing REST APIs"
+      "@test-rest|Testing REST APIs"
     ],
     depth: [
-      "*Contract testing between services",
-      "Testing async and event-driven flows",
-      "Mutation testing",
-      "Flaky tests",
-      "Testing in production"
+      "*@test-contract|Contract testing between services",
+      "@test-async|Testing async and event-driven flows",
+      "@test-mutation|Mutation testing",
+      "@test-flaky|Flaky tests",
+      "@test-prod|Testing in production"
     ] },
   { key: "dsa", title: "DSA for interviews",
     blurb: "Interview patterns, each animated on a small example.",
