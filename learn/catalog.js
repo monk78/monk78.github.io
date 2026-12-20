@@ -101,20 +101,20 @@ window.CATALOG = [
   { key: "cache", title: "Caching",
     blurb: "Where speed is won, and where subtle data bugs come from.",
     core: [
-      "Where caches live: browser, CDN, in-process, Redis",
+      "@cache-layers|Where caches live: browser, CDN, in-process, Redis",
       "*@cache-aside|Cache-aside: reads, writes and invalidation",
-      "Spring Cache: @Cacheable, @CacheEvict, keys and TTLs",
-      "Redis data structures and when to use each",
-      "*Eviction policies: LRU, LFU, TTL"
+      "@cache-spring|Spring Cache: @Cacheable, @CacheEvict, keys and TTLs",
+      "@cache-redis-types|Redis data structures and when to use each",
+      "*@cache-eviction|Eviction policies: LRU, LFU, TTL"
     ],
     depth: [
-      "*Cache stampede and how to prevent it",
-      "*Keeping cache and database consistent",
-      "Hot keys and big keys",
-      "*Redis internals: event loop, persistence, cluster slots",
-      "*Distributed locks with Redis",
-      "*Rate limiting with Redis: token bucket, sliding window",
-      "CDN caching and Cache-Control headers"
+      "*@cache-stampede|Cache stampede and how to prevent it",
+      "*@cache-consistency|Keeping cache and database consistent",
+      "@cache-hotkeys|Hot keys and big keys",
+      "*@cache-redis-internals|Redis internals: event loop, persistence, cluster slots",
+      "*@cache-locks|Distributed locks with Redis",
+      "*@cache-ratelimit|Rate limiting with Redis: token bucket, sliding window",
+      "@cache-cdn|CDN caching and Cache-Control headers"
     ] },
   { key: "msg", title: "Messaging and event-driven systems",
     blurb: "Kafka, Pub/Sub and the patterns that make asynchronous systems reliable.",
