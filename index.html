@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Varun Pandey</title>
-<meta name="claude:search" content="A personal portfolio website for a backend software engineer, with an introduction, work experience timeline, a featured project, filterable project cards, skills, achievements and contact links. It has a deep navy background with sky blue and pink accents and a drawn illustration of a code window, a server stack and connected services. Also called a developer portfolio, resume site, personal homepage or GitHub Pages site.">
+<meta name="claude:search" content="A personal portfolio website for a backend software engineer, with an introduction, work experience timeline, a resume section with view and download buttons, a featured project, filterable project cards, skills, achievements and contact links. It has a deep navy background with sky blue and pink accents and a drawn illustration of a code window, a server stack and connected services. Also called a developer portfolio, resume site, personal homepage or GitHub Pages site.">
 <meta name="description" content="Varun Pandey: backend software engineer working with Java, Spring Boot, Kafka and Kubernetes. Previously at Samsung SDS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,11 +34,11 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav b{font-weight:600;font-size:18px}
 nav ul{display:flex;gap:clamp(12px,3vw,28px);list-style:none;margin:0;padding:0;font-size:15px}
 nav ul a{color:var(--soft)}nav ul a:hover{color:var(--ink);text-decoration:none}
-@media(max-width:520px){nav ul li:nth-child(3){display:none}}
+@media(max-width:600px){nav ul li:nth-child(2),nav ul li:nth-child(3){display:none}}
 </style>
 <nav><div class="wrap">
   <b>Varun Pandey</b>
-  <ul><li><a href="#work">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#work">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 </div></nav>
 
 <style>
@@ -264,6 +264,38 @@ nav ul a{color:var(--soft)}nav ul a:hover{color:var(--ink);text-decoration:none}
       <li><b>Samsung Pro Level Certification</b><span>Samsung's advanced programming and problem-solving test</span></li>
       <li><b>Infosys InfyTQ Certification</b><span>Infosys</span></li>
     </ol>
+  </div>
+</div></section>
+
+<style>
+.cv .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.cv p{color:var(--soft);max-width:34em;margin-bottom:26px}
+.sheet{background:#fff;color:#1a2b3c;border-radius:14px;padding:clamp(20px,3vw,32px);box-shadow:0 18px 0 -6px #061a2e;font-size:14px;line-height:1.45}
+.sheet b{display:block;font-size:22px;color:#0a2540;font-weight:600}
+.sheet small{display:block;color:#4a6178;margin-bottom:14px}
+.sheet h4{margin:14px 0 6px;font-size:13px;color:#d63462;font-weight:700;border-bottom:1px solid #e3e9ef;padding-bottom:4px}
+.sheet .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sheet .row span:last-child{color:#4a6178}
+@media(max-width:820px){.cv .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band cv" id="resume" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+  <div>
+    <h2>Resume</h2>
+    <p>Five years of backend engineering at Samsung SDS and Pioneer InfoTech, a B.Tech in Computer Science from NIT Srinagar, and top-130 global ranks in the CodeChef and HackerEarth long challenges, all on one page.</p>
+    <div class="cta">
+      <a class="btn main" href="Varun_Pandey_Resume.pdf" target="_blank" rel="noopener">View resume</a>
+      <a class="btn alt" href="Varun_Pandey_Resume.pdf" download>Download PDF</a>
+    </div>
+  </div>
+  <div class="sheet" aria-hidden="true">
+    <b>Varun Pandey</b><small>Backend Software Engineer · New Delhi</small>
+    <h4>Experience</h4>
+    <div class="row"><span>Pioneer InfoTech, Software Engineer</span><span>2023 – 2026</span></div>
+    <div class="row"><span>Samsung SDS, Software Engineer</span><span>2021 – 2023</span></div>
+    <h4>Education</h4>
+    <div class="row"><span>NIT Srinagar, B.Tech CSE</span><span>2017 – 2021</span></div>
+    <h4>Skills</h4>
+    <div>Java · Spring Boot · Kafka · PostgreSQL · Docker · Kubernetes · GCP</div>
   </div>
 </div></section>
 
