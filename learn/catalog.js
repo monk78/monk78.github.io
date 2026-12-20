@@ -160,22 +160,22 @@ window.CATALOG = [
   { key: "micro", title: "Microservices patterns",
     blurb: "How services find each other, talk to each other and survive each other's failures.",
     core: [
-      "Monolith vs modular monolith vs microservices",
-      "*Service discovery",
-      "*API gateway and backend-for-frontend",
-      "Synchronous vs asynchronous communication",
-      "Configuration and secrets per environment",
-      "*Distributed tracing basics"
+      "@micro-arch|Monolith vs modular monolith vs microservices",
+      "*@micro-discovery|Service discovery",
+      "*@micro-bff|API gateway and backend-for-frontend",
+      "@micro-sync|Synchronous vs asynchronous communication",
+      "@micro-config|Configuration and secrets per environment",
+      "*@micro-tracing|Distributed tracing basics"
     ],
     depth: [
       "*@micro-breaker|Circuit breaker: closed, open, half-open",
-      "*Bulkheads, rate limiters and load shedding",
-      "*Cascading failures",
-      "*Sagas: choreography vs orchestration",
-      "Database per service and data ownership",
-      "Domain-driven design: bounded contexts and aggregates",
-      "Service mesh: sidecars, mTLS, traffic splitting",
-      "Strangler fig migration"
+      "*@micro-bulkhead|Bulkheads, rate limiters and load shedding",
+      "*@micro-cascade|Cascading failures",
+      "*@micro-sagas|Sagas: choreography vs orchestration",
+      "@micro-dbper|Database per service and data ownership",
+      "@micro-ddd|Domain-driven design: bounded contexts and aggregates",
+      "@micro-mesh|Service mesh: sidecars, mTLS, traffic splitting",
+      "@micro-strangler|Strangler fig migration"
     ] },
   { key: "lld", title: "Low-level design and design patterns",
     blurb: "Classes that stay clean as requirements change, and the classic LLD interview problems.",
