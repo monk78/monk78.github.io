@@ -55,21 +55,21 @@ window.CATALOG = [
     blurb: "Everything a request touches between the user's device and your service.",
     core: [
       "*@web-url|What happens when you type a URL",
-      "HTTP essentials: methods, status codes, headers, idempotency",
-      "*HTTP/1.1 vs HTTP/2 vs HTTP/3",
-      "REST API design: resources, versioning, pagination",
-      "Error responses, ProblemDetail and OpenAPI",
-      "*CORS and the preflight request",
-      "Calling other services: RestClient, WebClient, Feign, timeouts"
+      "@web-http|HTTP essentials: methods, status codes, headers, idempotency",
+      "*@web-versions|HTTP/1.1 vs HTTP/2 vs HTTP/3",
+      "@web-rest|REST API design: resources, versioning, pagination",
+      "@web-openapi|Error responses, ProblemDetail and OpenAPI",
+      "*@web-cors|CORS and the preflight request",
+      "@web-clients|Calling other services: RestClient, WebClient, Feign, timeouts"
     ],
     depth: [
-      "*gRPC and Protocol Buffers vs REST",
-      "GraphQL: strengths, the N+1 problem, when not to use it",
-      "*Polling vs long polling vs SSE vs WebSockets",
-      "*Idempotency keys for safe retries",
-      "API backward compatibility and deprecation",
-      "Webhooks: delivery, retries, signing",
-      "*API gateway responsibilities"
+      "*@web-grpc|gRPC and Protocol Buffers vs REST",
+      "@web-graphql|GraphQL: strengths, the N+1 problem, when not to use it",
+      "*@web-realtime|Polling vs long polling vs SSE vs WebSockets",
+      "*@web-idempotency|Idempotency keys for safe retries",
+      "@web-compat|API backward compatibility and deprecation",
+      "@web-webhooks|Webhooks: delivery, retries, signing",
+      "*@web-gateway|API gateway responsibilities"
     ] },
   { key: "db", title: "Databases, SQL and JPA",
     blurb: "Indexes, transactions, JPA and scaling data, where most incidents and design questions end.",
