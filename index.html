@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Varun Pandey</title>
-<meta name="claude:search" content="A personal portfolio website for a backend software engineer, with an introduction, work experience timeline, a resume section with view and download buttons, a featured project, filterable project cards, skills, achievements and contact links. It has a deep navy background with sky blue and pink accents and a drawn illustration of a code window, a server stack and connected services. Also called a developer portfolio, resume site, personal homepage or GitHub Pages site.">
+<meta name="claude:search" content="A personal portfolio website for a backend software engineer, with an introduction, work experience timeline, a resume section with view and download buttons, two animated horizontal request flows, a write path and a cache read path, through a client, API gateway, microservice, Redis, Kafka and a database, a featured project, filterable project cards, skills, achievements and contact links. It has a deep navy background with sky blue and pink accents and a drawn illustration of a code window, a server stack and connected services. Also called a developer portfolio, resume site, personal homepage or GitHub Pages site.">
 <meta name="description" content="Varun Pandey: backend software engineer working with Java, Spring Boot, Kafka and Kubernetes. Previously at Samsung SDS.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -167,6 +167,53 @@ nav ul a{color:var(--soft)}nav ul a:hover{color:var(--ink);text-decoration:none}
       </div>
     </article>
   </div>
+</div></section>
+
+<style>
+.sd{background:var(--bg2);border-block:1px solid var(--line)}
+.sd .wrap{display:grid;gap:clamp(28px,4vw,44px)}
+.rf .fh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:6px}
+.rf .fh b{font-size:clamp(20px,2.4vw,24px);font-weight:500}
+.rf .fh span{color:var(--soft)}
+.flowx{overflow-x:auto;scrollbar-width:thin}
+.pipe{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:22px 0 10px;min-width:600px}
+.wire{position:absolute;background:var(--line);border-radius:2px}
+.node{position:relative;text-align:center;transition:opacity .3s}
+.node.off{opacity:.28}
+.ic{position:relative;z-index:1;width:56px;height:56px;margin:0 auto 10px;border-radius:16px;display:grid;place-items:center;background:#0f3256;border:2px solid var(--line);color:var(--sky);transition:all .3s}
+.node.on .ic{border-color:var(--pink);color:#fff;background:#3a2448;box-shadow:0 0 0 6px rgba(255,92,138,.18)}
+.node b{display:block;font-size:15px;font-weight:600;line-height:1.3}
+.node span{display:block;font-size:13px;color:var(--soft)}
+.packet{position:absolute;left:0;top:0;z-index:2;width:14px;height:14px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 5px rgba(255,92,138,.25);opacity:0;pointer-events:none}
+.cap{margin:8px 0 0;min-height:1.6em;color:var(--sky);font-weight:500}
+</style>
+<section class="band sd" id="flows" aria-label="How requests flow through my systems"><div class="wrap">
+  <article class="rf" id="flow-write">
+    <div class="fh"><b>Write path</b><span>Creating a job: validated, de-duplicated, published as an event and stored.</span></div>
+    <div class="flowx"><div class="pipe">
+      <div class="wire"></div><div class="packet"></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M12 27h8M16 22v5"/></svg></div><b>Client</b><span>Web or mobile app</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4l10 4v7c0 7-4.5 11-10 13C10.5 26 6 22 6 15V8z"/><path d="M12 16l3 3 5-6"/></svg></div><b>API Gateway</b><span>Auth · routing</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l11 6.5v13L16 29 5 22.5v-13z"/><circle cx="16" cy="16" r="4"/></svg></div><b>Microservice</b><span>Spring Boot</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3L8 18h8l-2 11 10-15h-8z"/></svg></div><b>Redis</b><span>Cache</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h18M4 16h24M4 23h14"/><circle cx="25" cy="9" r="2.5"/><circle cx="22" cy="23" r="2.5"/></svg></div><b>Kafka</b><span>Event stream</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="10" ry="4"/><path d="M6 8v16c0 2.2 4.5 4 10 4s10-1.8 10-4V8M6 16c0 2.2 4.5 4 10 4s10-1.8 10-4"/></svg></div><b>Database</b><span>PostgreSQL</span></div>
+    </div></div>
+    <p class="cap" aria-live="off">Client sends POST /jobs</p>
+  </article>
+  <article class="rf" id="flow-read">
+    <div class="fh"><b>Read path</b><span>Fetching a job: answered from the Redis cache, so Kafka and the database are never touched.</span></div>
+    <div class="flowx"><div class="pipe">
+      <div class="wire"></div><div class="packet"></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M12 27h8M16 22v5"/></svg></div><b>Client</b><span>Web or mobile app</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4l10 4v7c0 7-4.5 11-10 13C10.5 26 6 22 6 15V8z"/><path d="M12 16l3 3 5-6"/></svg></div><b>API Gateway</b><span>Auth · routing</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l11 6.5v13L16 29 5 22.5v-13z"/><circle cx="16" cy="16" r="4"/></svg></div><b>Microservice</b><span>Spring Boot</span></div>
+      <div class="node"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3L8 18h8l-2 11 10-15h-8z"/></svg></div><b>Redis</b><span>Cache</span></div>
+      <div class="node off"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h18M4 16h24M4 23h14"/><circle cx="25" cy="9" r="2.5"/><circle cx="22" cy="23" r="2.5"/></svg></div><b>Kafka</b><span>Event stream</span></div>
+      <div class="node off"><div class="ic"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="10" ry="4"/><path d="M6 8v16c0 2.2 4.5 4 10 4s10-1.8 10-4V8M6 16c0 2.2 4.5 4 10 4s10-1.8 10-4"/></svg></div><b>Database</b><span>PostgreSQL</span></div>
+    </div></div>
+    <p class="cap" aria-live="off">Client sends GET /jobs/42</p>
+  </article>
 </div></section>
 
 <style>
@@ -355,6 +402,49 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);text-align:ce
   }
   document.getElementById("sk").innerHTML = skills.map(([h, xs]) => `<div><h3>${esc(h)}</h3><ul>${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
   document.getElementById("yr").textContent = new Date().getFullYear();
+
+  {
+    const flows = [
+      { el: "flow-write", path: [0,1,2,3,4,5], caps: ["Client sends POST /jobs", "API Gateway checks the token and routes the call", "Spring Boot service validates the request", "Redis blocks duplicate requests", "Kafka publishes a JobCreated event", "PostgreSQL stores the job"], done: "202 Accepted returned to the client" },
+      { el: "flow-read", path: [0,1,2,3], caps: ["Client sends GET /jobs/42", "API Gateway checks the token and routes the call", "Service checks the cache first", "Cache hit in Redis, no database call"], done: "200 OK returned to the client" }
+    ];
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const sleep = ms => new Promise(r => setTimeout(r, ms));
+    for (const f of flows) {
+      const root = document.getElementById(f.el), pipe = root.querySelector(".pipe"), nodes = [...pipe.querySelectorAll(".node")];
+      const pk = pipe.querySelector(".packet"), wire = pipe.querySelector(".wire"), cap = root.querySelector(".cap");
+      const ctr = i => { const r = nodes[i].querySelector(".ic").getBoundingClientRect(), p = pipe.getBoundingClientRect(); return [r.left - p.left + r.width/2, r.top - p.top + r.height/2]; };
+      const lay = () => { const [x1,y1] = ctr(0), [x2] = ctr(5); Object.assign(wire.style, {left: x1+"px", top: (y1-1)+"px", width: (x2-x1)+"px", height: "2px"}); };
+      const wireObs = new ResizeObserver(lay); wireObs.observe(pipe);
+      if (calm) continue;
+      let seen = false;
+      const seeObs = new IntersectionObserver(es => { seen = es[0].isIntersecting; }); seeObs.observe(root);
+      const at = i => { const [x,y] = ctr(i); return `translate(${x-7}px,${y-7}px)`; };
+      const move = async (a, b, col) => { pk.getAnimations().forEach(x => x.cancel()); pk.style.background = col; pk.style.opacity = 1;
+        await pk.animate([{transform: at(a)}, {transform: at(b)}], {duration: Math.max(1, 360 * Math.abs(b-a)), easing: "ease-in-out", fill: "forwards"}).finished; };
+      const box = root.querySelector(".flowx");
+      const light = i => { nodes.forEach((n,j) => n.classList.toggle("on", j === i));
+        if (i >= 0 && box.scrollWidth > box.clientWidth + 4) box.scrollTo({left: nodes[i].offsetLeft - box.clientWidth/2 + nodes[i].offsetWidth/2, behavior: "smooth"}); };
+      (async () => {
+        await sleep(f.el === "flow-read" ? 1200 : 300);
+        for (;;) {
+          while (!seen) await sleep(400);
+          let prev = f.path[0];
+          for (let k = 0; k < f.path.length; k++) {
+            const i = f.path[k];
+            await move(k ? prev : i, i, "var(--pink)");
+            light(i); cap.textContent = f.caps[k];
+            await sleep(1000); prev = i;
+          }
+          await move(prev, 0, "var(--sky)");
+          light(0); cap.textContent = f.done;
+          await sleep(1600);
+          light(-1); pk.style.opacity = 0;
+          await sleep(600);
+        }
+      })();
+    }
+  }
   addEventListener("claude:export", e => e.detail.setRows("#list", projects.map(p => ({Project:p.n, Year:p.y, Description:p.d, Built_with:p.t.join(", "), Link:"https://github.com/monk78/"+p.r}))));
 }
 </script>
