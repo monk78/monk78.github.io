@@ -1,0 +1,353 @@
+// Course catalog: every module and lesson.
+// Lesson string format: optional "*" = strong animation candidate,
+// optional "@id|" = fixed lesson id (used by animated lessons).
+window.CATALOG = [
+  { key: "java", title: "Core Java and the JVM",
+    blurb: "What the JVM does under your code: memory, collections, concurrency and garbage collection.",
+    core: [
+      "*How Java code runs: bytecode, class loading, the JIT compiler",
+      "*JVM memory: stack, heap and metaspace",
+      "*@java-hashmap|How HashMap stores and finds a key",
+      "Collections internals: ArrayList, LinkedHashMap, TreeMap",
+      "equals and hashCode contract, immutability, records",
+      "Exceptions: checked vs unchecked, try-with-resources",
+      "Generics, type erasure and wildcards",
+      "*How a stream pipeline processes elements",
+      "Optional and functional interfaces",
+      "Java 17 to 21 features: records, sealed classes, pattern matching"
+    ],
+    depth: [
+      "*Garbage collection: G1 regions, ZGC, reading GC logs",
+      "*Threads and the Java Memory Model: visibility, happens-before",
+      "synchronized, ReentrantLock, ReadWriteLock, StampedLock",
+      "*Thread pools and ExecutorService: queues, rejection, sizing",
+      "CompletableFuture and async composition",
+      "*Virtual threads vs platform threads",
+      "*ConcurrentHashMap internals, atomics and CAS",
+      "Deadlocks and reading a thread dump",
+      "Memory leaks, heap dumps and OutOfMemoryError types",
+      "Class loaders and reflection"
+    ] },
+  { key: "spring", title: "Spring Boot internals",
+    blurb: "What Spring does at startup and on every request, so the \"magic\" stops being magic.",
+    core: [
+      "*@spring-startup|What happens when a Spring Boot app starts",
+      "*Inversion of control and dependency injection",
+      "*Bean lifecycle: creation, injection, @PostConstruct, destruction",
+      "Bean scopes: singleton, prototype, request, session",
+      "Auto-configuration, starters and @Conditional",
+      "Configuration: profiles, @ConfigurationProperties, environment variables",
+      "*@rest-flow|How a REST request travels through Spring Boot",
+      "Validation with Bean Validation",
+      "*Exception handling with @RestControllerAdvice and ProblemDetail",
+      "Spring Boot Actuator: health, metrics, info"
+    ],
+    depth: [
+      "*Proxies and AOP: how @Transactional, @Cacheable and @Async work",
+      "*The self-invocation trap with @Transactional",
+      "Circular dependencies and how to break them",
+      "Writing your own starter and auto-configuration",
+      "WebFlux and reactive streams vs MVC with virtual threads",
+      "Startup time and memory: lazy init, native images, CDS",
+      "Graceful shutdown in Kubernetes"
+    ] },
+  { key: "web", title: "APIs and the web",
+    blurb: "Everything a request touches between the user's device and your service.",
+    core: [
+      "*@web-url|What happens when you type a URL",
+      "HTTP essentials: methods, status codes, headers, idempotency",
+      "*HTTP/1.1 vs HTTP/2 vs HTTP/3",
+      "REST API design: resources, versioning, pagination",
+      "Error responses, ProblemDetail and OpenAPI",
+      "*CORS and the preflight request",
+      "Calling other services: RestClient, WebClient, Feign, timeouts"
+    ],
+    depth: [
+      "*gRPC and Protocol Buffers vs REST",
+      "GraphQL: strengths, the N+1 problem, when not to use it",
+      "*Polling vs long polling vs SSE vs WebSockets",
+      "*Idempotency keys for safe retries",
+      "API backward compatibility and deprecation",
+      "Webhooks: delivery, retries, signing",
+      "*API gateway responsibilities"
+    ] },
+  { key: "db", title: "Databases, SQL and JPA",
+    blurb: "Indexes, transactions, JPA and scaling data, where most incidents and design questions end.",
+    core: [
+      "SQL fluency: joins, window functions, CTEs",
+      "Schema design, normalisation and denormalisation",
+      "*@db-btree|How a B-tree index finds a row",
+      "*Reading EXPLAIN ANALYZE output",
+      "*Transactions and ACID",
+      "*Isolation levels and their anomalies",
+      "JPA and Hibernate basics: entities, relationships, fetch types",
+      "*@db-nplus1|The N+1 query problem and how to fix it",
+      "*Hibernate persistence context and dirty checking",
+      "@Transactional propagation and rollback rules",
+      "*Connection pooling with HikariCP",
+      "Database migrations with Flyway or Liquibase"
+    ],
+    depth: [
+      "*MVCC in PostgreSQL",
+      "*Optimistic vs pessimistic locking, deadlocks",
+      "*Replication, replica lag and read-your-writes",
+      "*Sharding and partitioning",
+      "*NoSQL trade-offs: document, wide-column, key-value",
+      "*LSM trees vs B-trees",
+      "Zero-downtime schema changes",
+      "Search with Elasticsearch",
+      "Time-series and analytics stores"
+    ] },
+  { key: "cache", title: "Caching",
+    blurb: "Where speed is won, and where subtle data bugs come from.",
+    core: [
+      "Where caches live: browser, CDN, in-process, Redis",
+      "*@cache-aside|Cache-aside: reads, writes and invalidation",
+      "Spring Cache: @Cacheable, @CacheEvict, keys and TTLs",
+      "Redis data structures and when to use each",
+      "*Eviction policies: LRU, LFU, TTL"
+    ],
+    depth: [
+      "*Cache stampede and how to prevent it",
+      "*Keeping cache and database consistent",
+      "Hot keys and big keys",
+      "*Redis internals: event loop, persistence, cluster slots",
+      "*Distributed locks with Redis",
+      "*Rate limiting with Redis: token bucket, sliding window",
+      "CDN caching and Cache-Control headers"
+    ] },
+  { key: "msg", title: "Messaging and event-driven systems",
+    blurb: "Kafka, Pub/Sub and the patterns that make asynchronous systems reliable.",
+    core: [
+      "Why queues: decoupling, buffering, async work",
+      "Queue vs pub/sub; Kafka vs RabbitMQ vs SQS vs Pub/Sub",
+      "*@msg-kafka|How Kafka moves a message from producer to consumer",
+      "*Producers: partition keys, batching, acks",
+      "*Consumer groups and rebalancing",
+      "Spring Kafka: listeners, error handlers, retry topics",
+      "*Dead letter queues and poison messages"
+    ],
+    depth: [
+      "*Delivery guarantees: at-most-once, at-least-once, exactly-once",
+      "*Message ordering and what breaks it",
+      "*@msg-outbox|The transactional outbox pattern",
+      "Idempotent consumers and deduplication",
+      "*Consumer lag, backpressure and scaling consumers",
+      "Event sourcing and CQRS",
+      "Schema evolution with Avro or Protobuf",
+      "Kafka Streams basics"
+    ] },
+  { key: "dist", title: "Distributed systems fundamentals",
+    blurb: "The theory behind every \"what happens if this node dies?\" question.",
+    core: [
+      "Scaling up vs scaling out",
+      "*Load balancing: L4 vs L7 and algorithms",
+      "*Stateless services and where session state goes",
+      "*CAP and PACELC in plain terms",
+      "Consistency models",
+      "*Timeouts, retries, backoff and jitter"
+    ],
+    depth: [
+      "*@dist-hashring|Consistent hashing and virtual nodes",
+      "*Leader election with Raft",
+      "*Quorums: N, R and W",
+      "Clocks: Lamport and vector clocks",
+      "*Two-phase commit vs sagas",
+      "Split brain, fencing and failure detection",
+      "*Unique ID generation: UUIDv7 and Snowflake",
+      "Bloom filters, HyperLogLog and count-min sketch"
+    ] },
+  { key: "micro", title: "Microservices patterns",
+    blurb: "How services find each other, talk to each other and survive each other's failures.",
+    core: [
+      "Monolith vs modular monolith vs microservices",
+      "*Service discovery",
+      "*API gateway and backend-for-frontend",
+      "Synchronous vs asynchronous communication",
+      "Configuration and secrets per environment",
+      "*Distributed tracing basics"
+    ],
+    depth: [
+      "*@micro-breaker|Circuit breaker: closed, open, half-open",
+      "*Bulkheads, rate limiters and load shedding",
+      "*Cascading failures",
+      "*Sagas: choreography vs orchestration",
+      "Database per service and data ownership",
+      "Domain-driven design: bounded contexts and aggregates",
+      "Service mesh: sidecars, mTLS, traffic splitting",
+      "Strangler fig migration"
+    ] },
+  { key: "lld", title: "Low-level design and design patterns",
+    blurb: "Classes that stay clean as requirements change, and the classic LLD interview problems.",
+    core: [
+      "SOLID principles with before-and-after code",
+      "Composition over inheritance",
+      "Creational patterns: builder, factory, singleton",
+      "*Structural patterns: adapter, decorator, proxy, facade",
+      "*Behavioural patterns: strategy, observer, state, chain of responsibility",
+      "UML class and sequence diagrams"
+    ],
+    depth: [
+      "*Design a parking lot",
+      "*Design an elevator system",
+      "*Design a rate limiter class",
+      "*@lld-lru|Design an LRU cache",
+      "Design Splitwise",
+      "Design BookMyShow seat booking",
+      "Design a vending machine",
+      "Design a logging framework",
+      "*Design a thread-safe key-value store with TTL",
+      "Design a notification service"
+    ] },
+  { key: "hld", title: "High-level system design",
+    blurb: "Case studies from requirements to architecture, with every request path animated.",
+    core: [
+      "The system design interview framework",
+      "*Back-of-envelope estimation",
+      "*@hld-shortener|Design a URL shortener",
+      "*Design a rate limiter service",
+      "Design Pastebin",
+      "*Design a notification system",
+      "Design a key-value store",
+      "Design a web crawler"
+    ],
+    depth: [
+      "*Design a chat system like WhatsApp",
+      "*Design a news feed",
+      "*Design ride hailing like Uber",
+      "*Design a payment system",
+      "Design video streaming like YouTube",
+      "*Design ticket booking like BookMyShow",
+      "Design search autocomplete",
+      "Design a distributed job scheduler",
+      "Design collaborative editing like Google Docs",
+      "*Design a workshop and inventory management system"
+    ] },
+  { key: "sec", title: "Security",
+    blurb: "From the login form to the service-to-service call.",
+    core: [
+      "Authentication vs authorization",
+      "*The Spring Security filter chain",
+      "*@sec-jwt|Login and JWT authentication, step by step",
+      "*Access tokens and refresh tokens",
+      "Password storage: bcrypt and argon2",
+      "Role- and permission-based access",
+      "OWASP API Top 10",
+      "Secrets management"
+    ],
+    depth: [
+      "*OAuth 2.0 and OpenID Connect with PKCE",
+      "*TLS and mutual TLS",
+      "Multi-tenant data isolation",
+      "Zero-trust networking basics",
+      "Audit logging and compliance",
+      "Threat modelling a feature"
+    ] },
+  { key: "ops", title: "Containers, cloud, CI/CD and deployment",
+    blurb: "From a merged pull request to users, and how it runs once there.",
+    core: [
+      "*Docker images, layers and multi-stage builds",
+      "Docker Compose for local development",
+      "*Kubernetes building blocks",
+      "*Liveness, readiness and startup probes",
+      "*@ops-pipeline|A CI/CD pipeline from push to production",
+      "*Deployment strategies: rolling, blue-green, canary",
+      "Environments and promotion",
+      "GCP essentials: GKE, Cloud SQL, Pub/Sub, IAM"
+    ],
+    depth: [
+      "*Kubernetes scheduling and autoscaling",
+      "Infrastructure as code with Terraform",
+      "GitOps with Argo CD",
+      "Feature flags and progressive delivery",
+      "*Zero-downtime deploys with migrations",
+      "*Multi-region and disaster recovery",
+      "Cloud networking: VPCs, subnets, NAT",
+      "Cost awareness"
+    ] },
+  { key: "obs", title: "Observability and reliability",
+    blurb: "Knowing when production is broken, why, and how to stop it happening again.",
+    core: [
+      "Logs, metrics and traces",
+      "Structured logging with correlation IDs",
+      "*Metrics with Micrometer, Prometheus and Grafana",
+      "*@obs-tracing|How a distributed trace is built",
+      "The four golden signals"
+    ],
+    depth: [
+      "*SLIs, SLOs and error budgets",
+      "Alerting on symptoms, not causes",
+      "*Incident response",
+      "Blameless postmortems",
+      "Chaos engineering and game days",
+      "Capacity planning"
+    ] },
+  { key: "perf", title: "Performance and scalability",
+    blurb: "Finding the real bottleneck before adding servers.",
+    core: [
+      "*Latency, throughput and percentiles",
+      "Load testing with Gatling, k6 or JMeter",
+      "*Profiling a Spring Boot app",
+      "Hunting slow queries"
+    ],
+    depth: [
+      "*Little's law and queueing",
+      "*Tail latency and timeout budgets",
+      "*@perf-pools|Thread pools and connection pools as one system",
+      "*Scaling a service from 1k to 100k requests per second",
+      "Async processing and batching",
+      "JVM tuning for containers"
+    ] },
+  { key: "test", title: "Testing",
+    blurb: "Tests that give you confidence to deploy on a Friday.",
+    core: [
+      "*The test pyramid",
+      "JUnit 5 and Mockito",
+      "Spring test slices",
+      "*@test-containers|Integration tests with Testcontainers",
+      "Testing REST APIs"
+    ],
+    depth: [
+      "*Contract testing between services",
+      "Testing async and event-driven flows",
+      "Mutation testing",
+      "Flaky tests",
+      "Testing in production"
+    ] },
+  { key: "dsa", title: "DSA for interviews",
+    blurb: "Interview patterns, each animated on a small example.",
+    core: [
+      "*Two pointers",
+      "*Sliding window",
+      "*@dsa-binary|Binary search, step by step",
+      "Hashing and prefix sums",
+      "*Monotonic stacks",
+      "*Heaps: top-k and running median",
+      "*Trees: traversals, BST, lowest common ancestor",
+      "*Graphs: BFS, DFS, topological sort, union-find",
+      "Recursion and backtracking",
+      "*Dynamic programming patterns",
+      "Intervals and greedy"
+    ],
+    depth: [
+      "*Shortest paths: Dijkstra and Bellman-Ford",
+      "Tries and string matching",
+      "Segment trees and Fenwick trees",
+      "Concurrency coding rounds",
+      "Explaining complexity out loud"
+    ] },
+  { key: "lead", title: "SDE3 skills beyond code",
+    blurb: "Scope, influence and judgement: what moves an engineer from SDE2 to SDE3.",
+    core: [
+      "*@lead-designdoc|From idea to shipped: the design document process",
+      "Running a design review",
+      "Architecture decision records",
+      "Milestones and estimation",
+      "Making the case for technical debt",
+      "Mentoring and code review",
+      "Owning incidents and postmortems",
+      "Working with product and other teams",
+      "Behavioural interviews with STAR stories"
+    ],
+    depth: [] }
+];
